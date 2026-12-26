@@ -1,3 +1,6 @@
+**Colab notebook:** <https://colab.research.google.com/drive/1Suir65s01JRFsPk-uLJ4Wq9SkPxBLeHR?usp=sharing>
+**Demo video:** <https://drive.google.com/file/d/1XmEU4whAjqU_Z4LYXKgdO43fUqRi7TO5/view?usp=sharing>
+
 # AI-Powered LinkedIn Post Generator
 
 A **LangChain / LangGraph agent** that writes a professional LinkedIn post from a **topic** and a **language**.
